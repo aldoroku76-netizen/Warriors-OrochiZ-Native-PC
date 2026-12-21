@@ -53,7 +53,6 @@ Siapkan seluruh berkas berikut sebelum menjalankan proses setup di dalam launche
 | **Decryptor 1** | `xextool.exe` (untuk dekripsi Xbox 360 XEX) |
 | **Decryptor 2** | `pspdecrypt.exe` (untuk dekripsi PSP EBOOT) |
 
-> **Catatan:** Pengguna **TIDAK perlu mengunduh `wozmod` secara terpisah**. Runtime inti `wozmod 0.3.1` beserta seluruh berkas lisensi GPLv3 sudah terintegrasi langsung di dalam folder `engine/` pada paket rilis.
 
 ---
 
