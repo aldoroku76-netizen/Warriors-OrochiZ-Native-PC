@@ -1,0 +1,37 @@
+CUSTOM COMMUNITY LAUNCHER LICENSE (woz-launcher)
+Copyright (c) 2026 Timotius
+
+SCOPE & IMPORTANT NOTICE
+1. Lisensi ini HANYA berlaku untuk perangkat lunak `woz-launcher.exe`
+   beserta dokumentasi dan paket aset lokalisasi Bahasa Indonesia buatan
+   komunitas oleh Timotius.
+2. Lisensi ini TIDAK mencakup, mengklaim, maupun memberikan hak apa pun atas
+   berkas game komersial "Musou Orochi Z" / "Warriors Orochi Z", ISO konsol,
+   merek dagang, maupun aset audio/visual resmi milik
+   KOEI TECMO GAMES CO., LTD. / Omega Force.
+3. Runtime inti terintegrasi `wozmod 0.3.1` yang berada di dalam subfolder
+   `engine/` TIDAK tunduk pada lisensi ini; komponen tersebut tetap tunduk
+   penuh pada lisensi aslinya (GNU General Public License v3.0 / GPL-3.0).
+   Lihat `THIRD_PARTY_LICENSES.md`, `engine/LICENSE`, dan `engine/licenses/`.
+
+PERMISSIONS & TERMS
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of `woz-launcher` and the associated community localization metadata/assets
+("the Software"), to use, copy, modify, merge, and distribute the Software
+for personal, non-commercial community use, subject to the following conditions:
+
+1. The above copyright notice (Copyright (c) 2026 Timotius), this scope notice,
+   and `THIRD_PARTY_LICENSES.md` shall be included in all copies or substantial
+   portions of the Software.
+2. Distributions must NOT bundle copyrighted commercial game files, console ISOs,
+   or proprietary decryption executables (`xextool.exe`, `pspdecrypt.exe`).
+3. Any redistribution that includes the `engine/` directory (`wozmod 0.3.1`)
+   must comply with the terms of the GNU General Public License v3.0 (GPL-3.0).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
