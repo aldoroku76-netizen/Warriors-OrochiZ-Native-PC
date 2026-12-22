@@ -7,22 +7,22 @@ Rilis perdana **Warriors Orochi Z Super Launcher (`v1.0.0`)** untuk Windows 10/1
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/01-launcher-play.jpg" alt="Launcher Utama Hero Guo Jia" width="100%"><br>
-      <sub><b>Launcher Utama</b> (Hero Guo Jia)</sub>
+      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/07-launcher-bahasa.png" alt="Tab Bahasa - Lokalisasi Indonesia 100%" width="100%"><br>
+      <sub><b>Tab Bahasa</b> - Lokalisasi Indonesia 100%</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/02-ingame-main-menu.jpg" alt="Menu Utama HD Bahasa Indonesia" width="100%"><br>
-      <sub><b>Menu Utama</b> (Tekstur HD Indonesia)</sub>
+      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/08-launcher-display.png" alt="Tab Display - Resolusi 4K & Kamera FOV" width="100%"><br>
+      <sub><b>Tab Display</b> - Resolusi 4K &amp; Kamera FOV</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/03-ingame-camp.jpg" alt="Markas / Camp" width="100%"><br>
-      <sub><b>Markas / Camp</b></sub>
+      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/09-launcher-setup.png" alt="Tab Setup - Pemasangan Mandiri 4 Langkah" width="100%"><br>
+      <sub><b>Tab Setup</b> - Pemasangan Mandiri 4 Langkah</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/06-ingame-battle.jpg" alt="Pertempuran In-Game" width="100%"><br>
-      <sub><b>Pertempuran In-Game</b></sub>
+      <img src="https://raw.githubusercontent.com/aldoroku76-netizen/Warriors-OrochiZ-Native-PC/main/docs/previews/10-launcher-trainer.png" alt="Tab Trainer - Live Cheat & Save Editor" width="100%"><br>
+      <sub><b>Tab Trainer</b> - Live Cheat &amp; Save Editor</sub>
     </td>
   </tr>
 </table>
