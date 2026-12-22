@@ -1,37 +1,71 @@
-CUSTOM COMMUNITY LAUNCHER LICENSE (woz-launcher)
-Copyright (c) 2026 Timotius
+WARRIORS OROCHI Z SUPER LAUNCHER (woz-launcher.exe)
+Proprietary / Community Distribution License
 
-SCOPE & IMPORTANT NOTICE
-1. Lisensi ini HANYA berlaku untuk perangkat lunak `woz-launcher.exe`
-   beserta dokumentasi dan paket aset lokalisasi Bahasa Indonesia buatan
-   komunitas oleh Timotius.
-2. Lisensi ini TIDAK mencakup, mengklaim, maupun memberikan hak apa pun atas
-   berkas game komersial "Musou Orochi Z" / "Warriors Orochi Z", ISO konsol,
-   merek dagang, maupun aset audio/visual resmi milik
-   KOEI TECMO GAMES CO., LTD. / Omega Force.
-3. Runtime inti terintegrasi `wozmod 0.3.1` yang berada di dalam subfolder
-   `engine/` TIDAK tunduk pada lisensi ini; komponen tersebut tetap tunduk
-   penuh pada lisensi aslinya (GNU General Public License v3.0 / GPL-3.0).
-   Lihat `THIRD_PARTY_LICENSES.md`, `engine/LICENSE`, dan `engine/licenses/`.
+Copyright (c) 2026 Timotius. All rights reserved.
 
-PERMISSIONS & TERMS
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of `woz-launcher` and the associated community localization metadata/assets
-("the Software"), to use, copy, modify, merge, and distribute the Software
-for personal, non-commercial community use, subject to the following conditions:
+-------------------------------------------------------------------------------
+IMPORTANT SCOPE AND THIRD-PARTY NOTICES
+-------------------------------------------------------------------------------
 
-1. The above copyright notice (Copyright (c) 2026 Timotius), this scope notice,
-   and `THIRD_PARTY_LICENSES.md` shall be included in all copies or substantial
-   portions of the Software.
-2. Distributions must NOT bundle copyrighted commercial game files, console ISOs,
-   or proprietary decryption executables (`xextool.exe`, `pspdecrypt.exe`).
-3. Any redistribution that includes the `engine/` directory (`wozmod 0.3.1`)
-   must comply with the terms of the GNU General Public License v3.0 (GPL-3.0).
+1. Scope of This License:
+   This license applies ONLY to the desktop launcher application
+   (`woz-launcher.exe`) and the community Indonesian localization pack assets
+   created by Timotius.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Upstream Setup Engine (GPL-3.0):
+   The integrated setup, ISO asset extraction, and `d3d9.dll` runtime engine
+   located inside the `engine/` directory of release archives is WOZMOD v0.3.1
+   by Defiance4331 (https://github.com/Defiance4331/wozmod).
+   That component is NOT governed by this license. It remains licensed strictly
+   under the GNU General Public License v3.0 (GPL-3.0). Full license text and
+   component notices are distributed inside `engine/LICENSE` and
+   `engine/licenses/`, and summarized in `THIRD_PARTY_LICENSES.md`.
+
+3. Commercial Game Ownership:
+   This license does NOT cover Musou Orochi Z / Warriors Orochi Z game files,
+   executables, audio, textures, disc images (ISO), or trademarks.
+   Musou Orochi Z and Warriors Orochi Z are trademarks and copyrighted works
+   of KOEI TECMO GAMES CO., LTD. and Omega Force.
+   This project is an independent, non-affiliated fan project.
+
+-------------------------------------------------------------------------------
+TERMS AND CONDITIONS FOR woz-launcher.exe AND COMMUNITY LOCALIZATION ASSETS
+-------------------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+the official release build of `woz-launcher.exe` and its accompanying community
+Indonesian localization pack (`lang-packs/`) to download, install, and use the
+Software personally for non-commercial purposes, subject to the following
+conditions:
+
+1. Permitted Use:
+   - Personal, non-commercial use alongside a legally owned copy of Musou
+     Orochi Z (PC JP v1.00) and legally obtained console disc images required
+     by WOZMOD.
+   - Sharing unmodified links pointing back to the official repository and
+     GitHub Releases page.
+
+2. Restrictions:
+   - Do not sell, rent, sublicense, or redistribute `woz-launcher.exe` or the
+     community Indonesian localization pack for commercial gain or behind a
+     paywall.
+   - Do not strip or remove copyright notices, credit to Defiance4331/wozmod,
+     credit to Timotius, or `THIRD_PARTY_LICENSES.md` from redistributed
+     archives.
+   - Do not bundle or redistribute commercial game files, ISOs, `xextool.exe`,
+     or `pspdecrypt.exe` alongside this Software.
+
+3. No Warranty:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+4. Third-Party Compliance:
+   All bundled open-source components (including WOZMOD v0.3.1 under GPL-3.0,
+   FFmpeg under LGPL-2.1, and Rust/TypeScript libraries) retain their own
+   licenses and rights. Where any conflict arises between this document and an
+   upstream open-source license, the upstream license governs that specific
+   component.

@@ -1,39 +1,42 @@
-# Commercial game files, disc images, and decryption tools (NEVER commit)
-*.iso
-*.xex
-xextool.exe
-pspdecrypt.exe
-OROCHI_Z.exe
-LINKDATA*
-Voice.bin
-*.sav
-save.dat
-save.dat.bak
-inputmap*.dat
-
-# Local backups, caches, staging, and build outputs
-backups/
+# Build artifacts & local caches
 .build-cache/
 .release-staging/
 release-artifacts/
-dist-release/
 dist/
+dist-release/
 node_modules/
 target/
 
-# Release archives and binaries (upload via GitHub Releases, not Git tree)
+# Binaries & release archives (upload via GitHub Releases, never commit to Git)
 *.exe
 *.dll
 *.zip
 *.7z
 *.rar
 *.wozpatch
+engine/
+backups/
+*.log
+*.tmp
+*.bak
 
-# Secrets and environment files
+# Commercial game files, disc images & decryption tools
+*.iso
+*.xex
+*.eboot
+OROCHI_Z.exe
+LINKDATA*
+Voice.bin
+xextool.exe
+pspdecrypt.exe
+save.dat
+inputmap*.dat
+
+# Secrets & local environment
 .env
 .env.*
 *.key
 *.pem
 *.pfx
 *.p12
-*.log
+secrets.*
