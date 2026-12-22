@@ -6,10 +6,10 @@ this file.
 ## [v1.0.0] - 2026-12-22
 
 ### Added
-- **Standalone Super Launcher Architecture:** Bundled the core **WOZMOD v0.3.1**
-  runtime engine by [Defiance4331/wozmod](https://github.com/Defiance4331/wozmod)
-  (GPL-3.0) inside `engine/`, removing the need for users to install WOZMOD
-  separately.
+- **Standalone Super Launcher Architecture:** Integrated the core **WOZMOD
+  v0.3.1** runtime engine by
+  [Defiance4331/wozmod](https://github.com/Defiance4331/wozmod) (GPL-3.0)
+  inside `engine/`, removing the need to install WOZMOD separately.
 - **4-Step Game Setup Wizard (`Setup` tab):** Automated pre-flight verification
   for the `Musou Orochi Z` folder, 3 required ISO images (XDVDFS/ISO9660), and
   decryption tools (`xextool.exe`, `pspdecrypt.exe`), with one-click Install /
@@ -35,13 +35,13 @@ this file.
     Musou in battle so the `Almighty` weapon fusion skill stays active).
   - **Safe Freeze Battle Timer** (prevents time-up defeat without freezing the
     master battle event tick or blocking officer spawns).
-  - Offline `save.dat` editor with automatic backup and checksum recalculation
-    (`0x25F24`).
+  - Offline `save.dat` editor covering 96 officers with automatic backup and
+    checksum recalculation (`0x25F24`).
 - **Frosted-Glass AAA UI and Guo Jia Identity:** Custom frameless window,
   multi-resolution Guo Jia PE icon (16px to 256px), crisp hero cutout staging,
   fluid responsive grid, and on-demand Lenis smooth scroll.
-- **Non-Blocking Async Backend:** All Tauri commands execute via `async fn` +
-  `spawn_blocking` with short-lived mutex locks, preventing Windows "Not
+- **Non-Blocking Async Backend:** All 26 Tauri commands execute via `async fn`
+  + `spawn_blocking` with short-lived mutex locks, preventing Windows "Not
   Responding" freezes during tab switches.
 
 ### Attribution

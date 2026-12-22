@@ -1,3 +1,3 @@
-b4bbade98e63c4d812c7e7ec8d020bcf5ffe0acfe5e441ddd91f8ea6bd8c041b  Warriors-Orochi-Z-Super-Launcher-v1.0.0-win64.zip
+b7a9bc01091dbc03652d42ead536ec4a3db3d0069be54e952661207365ad88ec  Warriors-Orochi-Z-Super-Launcher-v1.0.0-win64.zip
 24fb981093bb73c9f1d1affc36f1f6ad9213ae6330882490c4ad9b5672d81d4b  woz-launcher.exe
 69f154e1c14b690a2e871c4c90bd99f0efdf45585832c7300d0f3155fe664118  lang-packs/patches/hires.wozpatch

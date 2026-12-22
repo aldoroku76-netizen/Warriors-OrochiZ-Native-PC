@@ -32,6 +32,10 @@ pspdecrypt.exe
 save.dat
 inputmap*.dat
 
+# Raw local assets (do not commit raw portrait sources)
+assets/guo-jia-art.png
+assets/guo-jia-source.png
+
 # Secrets & local environment
 .env
 .env.*
